@@ -144,7 +144,6 @@
 		A509C2FA21AAF2C700E0BF04 /* Background.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Background.png; sourceTree = "<group>"; };
 		A509C2FD21AAF76400E0BF04 /* Background2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Background2.png; sourceTree = "<group>"; };
 		A50CF95A1D75C2E10037C7CD /* gear.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gear.png; sourceTree = "<group>"; };
-		A515554A23D0E69400DDCC95 /* My Essential Oil Remedies Lite.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "My Essential Oil Remedies Lite.plist"; sourceTree = "<group>"; };
 		A515BA1620E84328009F4845 /* cart-plus@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cart-plus@2x.png"; sourceTree = "<group>"; };
 		A515BA1720E84329009F4845 /* TBB_cart-plus.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TBB_cart-plus.png"; sourceTree = "<group>"; };
 		A515BA1820E84329009F4845 /* TBB_cart-plus@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TBB_cart-plus@2x.png"; sourceTree = "<group>"; };
@@ -286,7 +285,6 @@
 		A505B0331D09A76900800310 /* MyEssentialOilRemedies */ = {
 			isa = PBXGroup;
 			children = (
-				A515554A23D0E69400DDCC95 /* My Essential Oil Remedies Lite.plist */,
 				A5E28E7D1D0B4FCE00052005 /* images */,
 				A505B06B1D09A79500800310 /* Classes */,
 				A505B06A1D09A77900800310 /* Form Classes */,
