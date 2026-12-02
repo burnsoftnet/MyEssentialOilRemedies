@@ -144,7 +144,6 @@
 		A509C2FA21AAF2C700E0BF04 /* Background.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Background.png; sourceTree = "<group>"; };
 		A509C2FD21AAF76400E0BF04 /* Background2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Background2.png; sourceTree = "<group>"; };
 		A50CF95A1D75C2E10037C7CD /* gear.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gear.png; sourceTree = "<group>"; };
-		A515554A23D0E69400DDCC95 /* My Essential Oil Remedies Lite.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "My Essential Oil Remedies Lite.plist"; sourceTree = "<group>"; };
 		A515BA1620E84328009F4845 /* cart-plus@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cart-plus@2x.png"; sourceTree = "<group>"; };
 		A515BA1720E84329009F4845 /* TBB_cart-plus.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TBB_cart-plus.png"; sourceTree = "<group>"; };
 		A515BA1820E84329009F4845 /* TBB_cart-plus@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TBB_cart-plus@2x.png"; sourceTree = "<group>"; };
@@ -201,27 +200,6 @@
 		A56BD7A823F1A9D300DF1029 /* TB_erlenmeyerFlask_selected@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TB_erlenmeyerFlask_selected@3x.png"; sourceTree = "<group>"; };
 		A56D7ACE21E2AB28008615EE /* systemBrown.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = systemBrown.png; sourceTree = "<group>"; };
 		A5841ECC1D8D9C9000DCDC98 /* search.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = search.png; sourceTree = "<group>"; };
-		A5A149CC1F5CE57A007B3371 /* lite_Icon-60.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-60.png"; sourceTree = "<group>"; };
-		A5A149CD1F5CE57A007B3371 /* lite_Icon-60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-60@2x.png"; sourceTree = "<group>"; };
-		A5A149CE1F5CE57A007B3371 /* lite_Icon-60@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-60@3x.png"; sourceTree = "<group>"; };
-		A5A149CF1F5CE57A007B3371 /* lite_Icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-72.png"; sourceTree = "<group>"; };
-		A5A149D01F5CE57A007B3371 /* lite_Icon-72@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-72@2x.png"; sourceTree = "<group>"; };
-		A5A149D11F5CE57A007B3371 /* lite_Icon-76.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-76.png"; sourceTree = "<group>"; };
-		A5A149D21F5CE57A007B3371 /* lite_Icon-76@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-76@2x.png"; sourceTree = "<group>"; };
-		A5A149D31F5CE57A007B3371 /* lite_Icon-76@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-76@3x.png"; sourceTree = "<group>"; };
-		A5A149D41F5CE57A007B3371 /* lite_Icon-iPadPro@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-iPadPro@2x.png"; sourceTree = "<group>"; };
-		A5A149D51F5CE57A007B3371 /* lite_Icon-Small-50.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Small-50.png"; sourceTree = "<group>"; };
-		A5A149D61F5CE57A007B3371 /* lite_Icon-Small-50@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Small-50@2x.png"; sourceTree = "<group>"; };
-		A5A149D71F5CE57A007B3371 /* lite_Icon-Small.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Small.png"; sourceTree = "<group>"; };
-		A5A149D81F5CE57A007B3371 /* lite_Icon-Small@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Small@2x.png"; sourceTree = "<group>"; };
-		A5A149D91F5CE57A007B3371 /* lite_Icon-Small@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Small@3x.png"; sourceTree = "<group>"; };
-		A5A149DA1F5CE57A007B3371 /* lite_Icon-Spotlight-40.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Spotlight-40.png"; sourceTree = "<group>"; };
-		A5A149DB1F5CE57A007B3371 /* lite_Icon-Spotlight-40@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Spotlight-40@2x.png"; sourceTree = "<group>"; };
-		A5A149DC1F5CE57A007B3371 /* lite_Icon-Spotlight-40@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon-Spotlight-40@3x.png"; sourceTree = "<group>"; };
-		A5A149DD1F5CE57A007B3371 /* lite_Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lite_Icon.png; sourceTree = "<group>"; };
-		A5A149DE1F5CE57A007B3371 /* lite_Icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_Icon@2x.png"; sourceTree = "<group>"; };
-		A5A149DF1F5CE57A007B3371 /* lite_iTunesArtwork.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lite_iTunesArtwork.png; sourceTree = "<group>"; };
-		A5A149E01F5CE57A007B3371 /* lite_iTunesArtwork@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lite_iTunesArtwork@2x.png"; sourceTree = "<group>"; };
 		A5A8093A25968720001DB0F5 /* iOSTestPlan.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = iOSTestPlan.xctestplan; sourceTree = "<group>"; };
 		A5C159511E3C13FC00F9864B /* My Essential Oil Remedies.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "My Essential Oil Remedies.entitlements"; sourceTree = "<group>"; };
 		A5C26B541D37BDB000476766 /* iphone.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = iphone.storyboard; sourceTree = "<group>"; };
@@ -307,7 +285,6 @@
 		A505B0331D09A76900800310 /* MyEssentialOilRemedies */ = {
 			isa = PBXGroup;
 			children = (
-				A515554A23D0E69400DDCC95 /* My Essential Oil Remedies Lite.plist */,
 				A5E28E7D1D0B4FCE00052005 /* images */,
 				A505B06B1D09A79500800310 /* Classes */,
 				A505B06A1D09A77900800310 /* Form Classes */,
@@ -406,34 +383,6 @@
 			name = Search;
 			sourceTree = "<group>";
 		};
-		A5A149CB1F5CE57A007B3371 /* lite */ = {
-			isa = PBXGroup;
-			children = (
-				A5A149CC1F5CE57A007B3371 /* lite_Icon-60.png */,
-				A5A149CD1F5CE57A007B3371 /* lite_Icon-60@2x.png */,
-				A5A149CE1F5CE57A007B3371 /* lite_Icon-60@3x.png */,
-				A5A149CF1F5CE57A007B3371 /* lite_Icon-72.png */,
-				A5A149D01F5CE57A007B3371 /* lite_Icon-72@2x.png */,
-				A5A149D11F5CE57A007B3371 /* lite_Icon-76.png */,
-				A5A149D21F5CE57A007B3371 /* lite_Icon-76@2x.png */,
-				A5A149D31F5CE57A007B3371 /* lite_Icon-76@3x.png */,
-				A5A149D41F5CE57A007B3371 /* lite_Icon-iPadPro@2x.png */,
-				A5A149D51F5CE57A007B3371 /* lite_Icon-Small-50.png */,
-				A5A149D61F5CE57A007B3371 /* lite_Icon-Small-50@2x.png */,
-				A5A149D71F5CE57A007B3371 /* lite_Icon-Small.png */,
-				A5A149D81F5CE57A007B3371 /* lite_Icon-Small@2x.png */,
-				A5A149D91F5CE57A007B3371 /* lite_Icon-Small@3x.png */,
-				A5A149DA1F5CE57A007B3371 /* lite_Icon-Spotlight-40.png */,
-				A5A149DB1F5CE57A007B3371 /* lite_Icon-Spotlight-40@2x.png */,
-				A5A149DC1F5CE57A007B3371 /* lite_Icon-Spotlight-40@3x.png */,
-				A5A149DD1F5CE57A007B3371 /* lite_Icon.png */,
-				A5A149DE1F5CE57A007B3371 /* lite_Icon@2x.png */,
-				A5A149DF1F5CE57A007B3371 /* lite_iTunesArtwork.png */,
-				A5A149E01F5CE57A007B3371 /* lite_iTunesArtwork@2x.png */,
-			);
-			path = lite;
-			sourceTree = "<group>";
-		};
 		A5C159521E3C153C00F9864B /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -480,7 +429,6 @@
 				A515BA1620E84328009F4845 /* cart-plus@2x.png */,
 				A515BA1720E84329009F4845 /* TBB_cart-plus.png */,
 				A515BA1820E84329009F4845 /* TBB_cart-plus@2x.png */,
-				A5A149CB1F5CE57A007B3371 /* lite */,
 				A5652D881E3E5F290029EB7A /* Icon-57.png */,
 				A5652D891E3E5F290029EB7A /* Icon-57@2x.png */,
 				A5652D8A1E3E5F290029EB7A /* Icon-notification-20.png */,
