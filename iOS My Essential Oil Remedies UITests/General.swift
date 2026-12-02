@@ -24,11 +24,12 @@ enum General {
             else if isNumber {
                 app.keys["numbers"].tap()
             }
-            //TODO: #129 Fix Later, this is acting Werid
-//            app.keys[key].tap()
-//            if isNumber {
-//                app.keys["letters"].tap()
-//            }
+            else{
+                app.keys[key].tap()
+                if isNumber {
+                    app.keys["letters"].tap()
+                }
+            }
         }
     }
 }
