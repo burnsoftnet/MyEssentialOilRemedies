@@ -21,7 +21,7 @@ enum MYSettings {
     #if DEBUG
     static let buggerMe = true
     #else
-    static let buggerMe = false
+    static let buggerMe = true
     #endif
 
     /// Group the oil list into alphabetical sections.

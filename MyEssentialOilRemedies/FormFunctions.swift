@@ -10,7 +10,11 @@ import UIKit
 
 /// Shared UI styling, alert and logging helpers used by all the forms.
 enum FormFunctions {
-
+    /** Generate the path to the debug log file in the Documents Directory */
+    static var debugFileURL = try! FileManager.default
+        .url(for: .documentDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
+        .appendingPathComponent("debug.log")
+    
     // MARK: Borders
 
     /// Creates a border around a text view.
@@ -143,10 +147,71 @@ enum FormFunctions {
             NSLog("DEBUG - %@ - %@", location, message)
         }
         #endif
+        if MYSettings.buggerMe {
+            NSLog("DEBUG - %@ - %@", location, message)
+            LogDebug(msg: message, location: location)
+        }
     }
 
     /// General method for logging errors that were caught.
     static func logError(from location: String, error: Error) {
         NSLog("Exception Error from %@  - %@", location, error.localizedDescription)
+    }
+    
+    /** Log Debug messages to a text file
+     - Parameter: msg - The debug Message to write to file
+     - Returns: True if the delete was success, false if there was an error
+     */
+    internal static func LogDebug(msg: String, location: String) -> Bool
+    {
+        var bAns = Bool();
+        do {
+                let now = Date()
+                let FullMsg = "\(now.formatted()) -\(location) - \(msg)\n"
+                bAns = try appendText(text: FullMsg, to: debugFileURL)
+                print("File successfully saved to: \(debugFileURL.path)")
+            } catch {
+                bAns = false
+                print("Failed to write file: \(error.localizedDescription)")
+            }
+        return bAns
+    }
+    /** Append text to a regular file or log file
+     - Parameter: text - The Content that you want to write to the file
+     - Parameter: fileURL - The File Path
+     - Returns: True if the delete was success, false if there was an error
+     */
+    static func appendText(text: String, to fileURL: URL) throws -> Bool
+    {
+        var bAns = Bool();
+        // 1. Convert the text string into UTF-8 data
+        guard let data = text.data(using: .utf8) else {
+            print("Error: Unable to encode string to UTF-8.")
+            return  false
+        }
+        
+        let fileManager = FileManager.default
+        
+        // 2. Create the file if it does not exist yet
+        if !fileManager.fileExists(atPath: fileURL.path) {
+            fileManager.createFile(atPath: fileURL.path, contents: nil, attributes: nil)
+        }
+        
+        do {
+            // 3. Open the file for writing
+            let fileHandle = try FileHandle(forWritingTo: fileURL)
+            
+            // 4. Move the file pointer to the very end of the file
+            try fileHandle.seekToEnd()
+            
+            // 5. Write the content and close the stream
+            try fileHandle.write(contentsOf: data)
+            try fileHandle.close()
+            bAns = true
+            print("Successfully appended text.")
+        } catch {
+            print("Error working with FileHandle: \(error.localizedDescription)")
+        }
+        return bAns
     }
 }
