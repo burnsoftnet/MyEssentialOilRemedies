@@ -162,19 +162,16 @@ enum FormFunctions {
      - Parameter: msg - The debug Message to write to file
      - Returns: True if the delete was success, false if there was an error
      */
-    internal static func LogDebug(msg: String, location: String) -> Bool
+    internal static func LogDebug(msg: String, location: String)
     {
-        var bAns = Bool();
         do {
                 let now = Date()
                 let FullMsg = "\(now.formatted()) -\(location) - \(msg)\n"
-                bAns = try appendText(text: FullMsg, to: debugFileURL)
+                _ = try appendText(text: FullMsg, to: debugFileURL)
                 print("File successfully saved to: \(debugFileURL.path)")
             } catch {
-                bAns = false
                 print("Failed to write file: \(error.localizedDescription)")
             }
-        return bAns
     }
     /** Append text to a regular file or log file
      - Parameter: text - The Content that you want to write to the file
