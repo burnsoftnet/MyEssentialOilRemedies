@@ -29,6 +29,7 @@ final class SearchViewController: UITableViewController, UISearchResultsUpdating
         controller.delegate = self
         return controller
     }()
+    
 
     // MARK: View Lifecycle
 
@@ -37,7 +38,13 @@ final class SearchViewController: UITableViewController, UISearchResultsUpdating
         setupGlobalVars()
         FormFunctions.setBackGroundImage(view)
         FormFunctions.setBackGroundImage(myTableView)
+        
+       // Optional: Keep the search bar visible at all times (not hidden on scroll)
+        navigationItem.hidesSearchBarWhenScrolling = false
+       // 3. Ensure the search bar doesn't stay on screen if navigating away
+        definesPresentationContext = true
     }
+    
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
